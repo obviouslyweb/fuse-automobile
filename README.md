@@ -3,7 +3,7 @@
 Project repository for the CSE 340 final project, a car dealership site made with Express and node.js.
 
 > [!IMPORTANT]
-> Due to not wanting to pay for a database host, the website isn't functional anymore and probably won't be going forward. That being said, if you really want to try to load it, the Render page is [here](https://fuse-automobile.onrender.com/).
+> Due to not wanting to pay for a database host for what was a side project, the website isn't functional anymore and probably won't be again going forward. As a result, the website hosting service has been suspended. It won't work, but the link for the website is [here](https://fuse-automobile.onrender.com/).
 
 ## Database Schema
 
